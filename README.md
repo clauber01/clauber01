@@ -113,7 +113,6 @@ Currículo aberto voltado para o aprendizado de Desenvolvimento Web Full Stack.
 
 - Aprimorar meus conhecimentos em Linguagem C
 - Desenvolver projetos práticos para o portfólio
-- Aprender JavaScript avançado
 - Estudar Banco de Dados
 - Evoluir no desenvolvimento Front-End
 - Conquistar minha primeira oportunidade na área de tecnologia
