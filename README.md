@@ -60,7 +60,7 @@ Site pessoal desenvolvido para apresentar minhas habilidades, experiências e pr
 
 ### 🌵 Xique-Xique Turismo
 
-🔗 **Repositório:** [xique-xique-turismo](https://github.com/clauber01/xique-xique-turismo)
+🔗 **Repositório:** [xique-xique-turismo]( https://clauber01.github.io/site_xique-xique/)
 
 Projeto desenvolvido para apresentar a cidade de Xique-Xique, Bahia, destacando pontos turísticos, cultura local e informações para visitantes.
 
