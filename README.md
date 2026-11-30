@@ -87,25 +87,6 @@ Repositório destinado aos exercícios e projetos desenvolvidos durante meus est
 - Estruturas Condicionais
 - Laços de Repetição
 - Vetores e Matrizes
-- Funções
-- Ponteiros
-- Structs
-
----
-
-## 📚 Estudos e Referências
-
-### Coding Interview University
-
-🔗 https://github.com/jwasham/coding-interview-university
-
-Roteiro completo de estudos para algoritmos, estruturas de dados e preparação para entrevistas técnicas.
-
-### The Odin Project
-
-🔗 https://github.com/TheOdinProject/curriculum
-
-Currículo aberto voltado para o aprendizado de Desenvolvimento Web Full Stack.
 
 ---
 
